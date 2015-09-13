@@ -1,12 +1,29 @@
 # Quick Start Guide
 
-1.	Select an IBI data file.
-2.	Adjust analysis options
-3.	Preview IBI or Run Analysis
-    1.	Click “Preview” to see a preview of the preprocessed IBI signal.
-    2.	Click “Run” to generate HRV results.
-4.	Select a tab to see results for that analysis method.
-5.	Export HRV results … if needed.
+![](https://raw.githubusercontent.com/wiki/jramshur/ECG_Viewer/images/ECG_Viewer.png)
+
+1. Select a directory that contains your ECG data files
+2. Select an ECG data file from the list.
+3. Set the sample rate used during the recording.
+4. Select filtering and beat detection options.
+5. Click “Preview”.
+6. Browse the data, add/read annotations, change options, etc.
+7. Export data … if needed.
+
+##Misc. Information
+
+### Shortcut Keys
+
+• Use the up and down arrow keys to jump to the next/previous IBI outlier.
+• Use the left and right arrow keys to jump to the next/previous detection.
+• You must click on somewhere on the GUI before using the arrow keys.
+• Double click on annotations to see more details.
+• Double click on file name to load the ECG.
+
+### Other
+
+• Use the arrow buttons next to the “preview” button to automatically load the previous/next ECG data file
+• “Start Time” and “Length” options located above the list of ECG files are used to limit the amount of data loaded from the ECG file. “Start time” represents the beginning time. “Length” represents the length of data to load in reference to the starting time. Start time + length = end time. 
 
 ## Function References
 
