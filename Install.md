@@ -39,7 +39,7 @@ Below are a list of dependencies that must be present and/or installed before us
 - MATLAB Wavelet Toolbox (OPTIONAL, needed IF using wavelet filtering)
 - MATLAB Distributed Computing Engine (OPTIONAL, needed IF using multicore support during beat detection)
 
-**File Dpendencies:** other files needed to run ECG Viewer
+**File Dependencies:** other files needed to run ECG Viewer
 - ecgViewer.m - primary GUI for ECG Viewer
 - fastsmooth.m - signal smoothing function
 - locateOutliers.m - locates IBI outliers or ectopic beats

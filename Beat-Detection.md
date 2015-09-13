@@ -17,6 +17,8 @@ Computational speed of template matching can be improved using the following thr
 3. Combination - This method combines both the skip indexing and parallelized methods. 
 Skipping samples, parallelizing code, and a combination of the two methods reduce computation time (17.2 s original) by approximately 64% (6.2 s), 58% (7.3 s), and 82% (3.16 s) respectively. These data are based on the results of 3 simulations of each technique using an ECG segment of 600,000 samples and a template of 161 samples in length.
 
+## Template Matching
+
 Two types of detection methods exist on the ECG Viewer GUI:
 
 1. Template Matching – standard template matching
@@ -31,12 +33,12 @@ Figure 1 – QRS detection using template matching. Plots include (a) example te
 
 ## Building a template
 
-• ECG Viewer’s template matching marks beats as the center of a matched template. For example, if you make the center of your template correspond with the R-wave peak, then template matching will mark R-waves on your ECG data, etc.
-• Averaging several QRS templates together may help create a more universal template
+- ECG Viewer’s template matching marks beats as the center of a matched template. For example, if you make the center of your template correspond with the R-wave peak, then template matching will mark R-waves on your ECG data, etc.
+- Averaging several QRS templates together may help create a more universal template
 
 
 
 ------
 
 ### Page Todo
-- finish page
+- elaborate on building a template

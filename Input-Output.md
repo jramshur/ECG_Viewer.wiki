@@ -16,8 +16,6 @@ The option labeled “Export current window only” tells ECG Viewer to only exp
 
 ![](https://raw.githubusercontent.com/wiki/jramshur/ECG_Viewer/images/module-export.png)
 
-## Annotations
-
 ------
 
 ### Page Todo

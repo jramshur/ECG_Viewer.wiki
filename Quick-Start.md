@@ -2,6 +2,8 @@
 
 ![](https://raw.githubusercontent.com/wiki/jramshur/ECG_Viewer/images/ECG_Viewer.png)
 
+## How to use ECG Viewer
+
 1. Select a directory that contains your ECG data files
 2. Select an ECG data file from the list.
 3. Set the sample rate used during the recording.
@@ -14,16 +16,16 @@
 
 ### Shortcut Keys
 
-• Use the up and down arrow keys to jump to the next/previous IBI outlier.
-• Use the left and right arrow keys to jump to the next/previous detection.
-• You must click on somewhere on the GUI before using the arrow keys.
-• Double click on annotations to see more details.
-• Double click on file name to load the ECG.
+- Use the up and down arrow keys to jump to the next/previous IBI outlier.
+- Use the left and right arrow keys to jump to the next/previous detection.
+- You must click on somewhere on the GUI before using the arrow keys.
+- Double click on annotations to see more details.
+- Double click on file name to load the ECG.
 
 ### Other
 
-• Use the arrow buttons next to the “preview” button to automatically load the previous/next ECG data file
-• “Start Time” and “Length” options located above the list of ECG files are used to limit the amount of data loaded from the ECG file. “Start time” represents the beginning time. “Length” represents the length of data to load in reference to the starting time. Start time + length = end time. 
+- Use the arrow buttons next to the “preview” button to automatically load the previous/next ECG data file
+- “Start Time” and “Length” options located above the list of ECG files are used to limit the amount of data loaded from the ECG file. “Start time” represents the beginning time. “Length” represents the length of data to load in reference to the starting time. Start time + length = end time. 
 
 ## Function References
 

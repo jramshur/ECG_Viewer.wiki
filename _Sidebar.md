@@ -15,4 +15,4 @@
 [ecg]: https://github.com/jramshur/ECG_Viewer/wiki/ECG-Filtering
 [beat]: https://github.com/jramshur/ECG_Viewer/wiki/Beat-Detection
 [ibi]: https://github.com/jramshur/ECG_Viewer/wiki/IBI-Filtering
-[ana]: https://github.com/jramshur/ECG_Viewer/wiki/Annotation-Database
+[ann]: https://github.com/jramshur/ECG_Viewer/wiki/Annotation-Database
