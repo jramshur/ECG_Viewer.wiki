@@ -18,11 +18,12 @@ Below are instructions for the two installation types available for ECG Viewer. 
 
 ### How to Install
 
-1. If you don't have the full MATLAB software package installed you will need to install the MATLAB Compiler Runtime (MCR) to let ECG Viewer work. Download and run MCRInstaller.exe [here](http://). 
+1. Download the MCRInstaller.exe and ECGViewer_v1.2.2.zip files from the orignal Sourceforge site: [https://sourceforge.net/projects/ecgviewer/files/Standalone Application/](https://sourceforge.net/projects/ecgviewer/files/Standalone%20Application/)
+2. If you don't have the full MATLAB software package installed you will need to install the MATLAB Compiler Runtime (MCR) to allow ECG Viewer to run. Run MCRInstaller.exe. 
 
-2. Before using the database features the first time you must create a datasourse in your Windows environment named "ann_db". For details see [http://matlab.izmiran.ru/help/toolbox/database/instal12.html#18933]([http://matlab.izmiran.ru/help/toolbox/database/instal12.html#18933](http://matlab.izmiran.ru/help/toolbox/database/instal12.html#18933)). This is only done once. This datasource must point to your Access database file. Please use the annotations.mdb file supplied as a blank database and rename it if needed.
+3. Before using the database features the first time you must create a datasourse in your Windows environment named "ann_db". For details see [http://matlab.izmiran.ru/help/toolbox/database/instal12.html#18933]([http://matlab.izmiran.ru/help/toolbox/database/instal12.html#18933](http://matlab.izmiran.ru/help/toolbox/database/instal12.html#18933)). This is only done once. This datasource must point to your Access database file. Please use the annotations.mdb file supplied as a blank database and rename it if needed.
 
-3. Unzip the ECGViewer_install.zip package. Run ECG_Viewer.exe to open the ECG Viewer user interface.
+4. Unzip the ECGViewer_v1.2.2.zip package. Run ECG_Viewer.exe to open the ECG Viewer user interface.
 
 ## Type 2: MATLAB Source Code
 
