@@ -1,4 +1,4 @@
-# HRVAS Wiki
+# ECG Viewer Wiki
 
 ## Description:
 
